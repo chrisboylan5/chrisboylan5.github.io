@@ -1,12 +1,17 @@
 body {
-  font-family: "Montserrat";
+  font-family: Georgia, serif;
   text-align: center;
+}
+
+page-content {
+  padding-left: 40px;
+  padding-right: 40px;
 }
 
 .newheader {
   background-color: #000e54;
   color: white;
-  font-family: "Oswald";
+  font-family: "BBH Bogle";
   font-size: 18px;
   padding-top: 10px;
   padding-bottom: 10px;
@@ -24,22 +29,29 @@ body {
 }
 
 h1 {
-  font-family: "BBH Bogle";
+  font-family: "Oswald";
   font-style: bold;
   font-size: 40px;
   text-align: center
 }
 
 h2 {
-  font-size: 24px;
+  font-size: 40px;
   margin-bottom: 1.5rem;
   text-align: center;
-  font-family: "Oswald";
+  font-family: "Montserrat";
 }
 
 h3 {
-  font-family: "Oswald";
-  font-size: 18px;
+  font-family: "Montserrat";
+  font-size: 12px;
+  margin-bottom: 1.5rem;
+  text-align: center
+}
+
+h4 {
+  font-family: "Montserrat";
+  font-size: 10px;
   margin-bottom: 1.5rem;
   text-align: center
 }
@@ -47,6 +59,7 @@ h3 {
 p {
   font-size: 20px;
   font-family: "Montserrat";
+  margin-bottom: 100px;
 }
 
 .otherimg {
@@ -63,17 +76,17 @@ li {
 
 ul {
   list-style-position: inside;
-  font-family: "Montserrat"
+  font-family: "BBH Bogle"
 }
 
-bbh-bogle-regular {
+.bbh-bogle-regular {
   font-family: "BBH Bogle", sans-serif;
   font-weight: 400;
   font-style: normal;
 }
 
 
-montserrat {
+.montserrat {
   font-family: "Montserrat", sans-serif;
   font-optical-sizing: auto;
   font-weight: 200;
@@ -81,7 +94,7 @@ montserrat {
 }
 
 
-oswald {
+.oswald {
   font-family: "Oswald", sans-serif;
   font-optical-sizing: auto;
   font-weight: 200;
@@ -94,16 +107,19 @@ nav {
   color: white;
 }
 
-navbar {
+.navbar {
   background-color: #000e54;
 }
 
 .navbar .navbar-brand,
 .navbar .nav-link {
   color: #fff;
-  font-family: "BBH Bogle";
 }
 
 .navbar .nav-link:hover {
   color: #cfd8ff;
+}
+
+a {
+  font-family: "BBH Bogle";
 }
